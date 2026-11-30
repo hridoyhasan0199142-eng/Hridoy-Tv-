@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://github.com/hridoyhasan0199142-eng/Hridoy-Tv-/blob/main/HASIB%20TV%20%20%E0%A6%AB%E0%A6%BE%E0%A6%87%E0%A6%B2%20%E0%A6%8F%E0%A6%A1%20%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%AC%E0%A7%87%E0%A6%A8%20(1).m3u",
+    "https://go.skym3u.dev/fgs3fc.m3u?s=fd20.m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
