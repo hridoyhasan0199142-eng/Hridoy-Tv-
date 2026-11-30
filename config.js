@@ -9,7 +9,7 @@ const CONFIG = Object.freeze({
 
     // BRANDING
     FALLBACK_LOGO:
-    "https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/KBPROTV.jpg",
+    "https://github.com/hridoyhasan0199142-eng/Hridoy-Tv-/blob/main/file_00000000d3208210a6daa611cc54b090.png",
 
     // PLAYLIST
     PLAYLIST:
