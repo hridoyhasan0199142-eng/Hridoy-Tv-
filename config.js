@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://raw.githubusercontent.com/hridoyhasan0199142-eng/Hridoy-Tv-/refs/heads/main/HASIB.m3u",
+    "HASIB TV  ফাইল এড থাকবেন (1).m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
