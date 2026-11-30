@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://tinyurl.com/2tnszdym",
+    "https://go.skym3u.dev/4kp7uu.m3u?s=748e",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
