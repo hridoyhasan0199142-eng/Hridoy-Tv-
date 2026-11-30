@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "",
+    "https://toffee.aliflaila.live/playlist.m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
