@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    " https://raw.githubusercontent.com/Mrbotrx/All-playlist-pro/refs/heads/main/bestiptvlinks.m3u",
+    " https://jtvplusm3u.knvh02v9pi6dct.workers.dev/playlist.m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
