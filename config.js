@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    " https://jtvplusm3u.knvh02v9pi6dct.workers.dev/playlist.m3u",
+    "https://iptv-kbtvpro.vercel.app/kbpro/dth/kallyan.m3u8",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
