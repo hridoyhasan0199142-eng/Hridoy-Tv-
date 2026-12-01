@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://github.com/hridoyhasan0199142-eng/Hridoy-Tv-/blob/main/Live.m3u",
+    "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
