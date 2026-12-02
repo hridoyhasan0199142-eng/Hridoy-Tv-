@@ -5,7 +5,7 @@ const CONFIG = Object.freeze({
     // APP INFORMATION
     APP_NAME: "Hridoy Tv",
     VERSION: "4.0.0",
-    DEVELOPER: "KALLYAN BISWAS",
+    DEVELOPER: "HRIDOY HASAN",
 
     // BRANDING
     FALLBACK_LOGO:
