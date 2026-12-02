@@ -12,7 +12,7 @@ const CONFIG = Object.freeze({
     "https://raw.githubusercontent.com/hridoyhasan0199142-eng/Hridoy-Tv-/refs/heads/main/image_1.jpg",
     // PLAYLIST
     PLAYLIST:
-     "https://liljnnprtqwoimmsjuhy.supabase.co/storage/v1/object/public/IPTV-Network/Auto%20Update/playlist_two.m3u",
+     "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u",
     
     // AUTO UPDATE
     AUTO_REFRESH: true,
