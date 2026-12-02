@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u",
+    "HASIB TV  ফাইল এড থাকবেন (1).m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
