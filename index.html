@@ -3,10 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-<meta name="theme-color" content="#06080d">
-<meta name="description" content="HRIDOY TV- live TV channels">
+<meta name="theme-color" content="#05070c">
+<meta name="description" content="HRIDOY TV - Modern Live TV & OTT Streaming">
 <title>HRIDOY Tv - Live TV</title>
 <link rel="icon" href="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/KBPROTV.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 
 <!-- hls.js pinned to major version 1 -->
@@ -18,80 +21,96 @@
 
 <header class="topbar">
     <div class="brand">
-        <img class="brand-logo" src="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/KBPROTV.jpg" alt="">
+        <div class="logo-wrap">
+            <img class="brand-logo" src="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/KBPROTV.jpg" alt="">
+        </div>
         <div>
             <strong class="brand-name">HRIDOY Tv</strong>
             <small class="brand-sub" id="channelCount">Loading…</small>
         </div>
     </div>
-    <button class="icon-btn" id="refreshButton" type="button" aria-label="Refresh channels">↻</button>
+    <button class="icon-btn" id="refreshButton" type="button" aria-label="Refresh channels" title="Refresh Playlist">↻</button>
 </header>
 
 <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-        <span>TV CHANNELS 24/7 ON PC &amp; MOBILE • WELCOME TO HRIDOY TV• YOUR ENTERTAINMENT, OUR PASSION</span>
-        <span>TV CHANNELS 24/7 ON PC &amp; MOBILE • WELCOME TO HRIDOY TV• YOUR ENTERTAINMENT, OUR PASSION</span>
+        <span>⚡ TV CHANNELS 24/7 ON PC &amp; MOBILE • WELCOME TO HRIDOY TV • YOUR ENTERTAINMENT, OUR PASSION</span>
+        <span>⚡ TV CHANNELS 24/7 ON PC &amp; MOBILE • WELCOME TO HRIDOY TV • YOUR ENTERTAINMENT, OUR PASSION</span>
     </div>
 </div>
 
-<!-- PLAYER DOCK: always locked to the top -->
+<!-- MODERN OTT PLAYER DOCK -->
 <section class="player-dock" id="playerDock">
 
     <div class="video-frame" id="videoFrame">
 
-        <video id="videoPlayer" playsinline webkit-playsinline preload="auto"></video>
+        <video id="videoPlayer" playsinline webkit-playsinline preload="auto" crossorigin="anonymous"></video>
 
+        <!-- Ambient Idle Screen -->
         <div class="overlay placeholder" id="placeholder">
+            <div class="placeholder-glow"></div>
             <img src="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/HRIDOY Tv.jpg" alt="">
             <h1>HRIDOY Tv</h1>
-            <p>Choose a channel to start watching</p>
+            <p>Select any channel below to stream in HD</p>
         </div>
 
+        <!-- Modern Glass Loader -->
         <div class="overlay loading-overlay" id="playerLoading" hidden>
-            <div class="spinner"></div>
-            <span>CONNECTING…</span>
+            <div class="modern-spinner">
+                <span></span><span></span><span></span>
+            </div>
+            <span class="loading-text">BUFFERING STREAM…</span>
         </div>
 
+        <!-- Error Screen -->
         <div class="overlay error-overlay" id="playerError" hidden>
+            <div class="error-icon">!</div>
             <h3>STREAM UNAVAILABLE</h3>
             <p id="errorText"></p>
             <div class="btn-row">
-                <button class="btn primary" id="retryButton" type="button">Retry</button>
-                <button class="btn" id="nextButton" type="button">Next channel</button>
+                <button class="btn primary" id="retryButton" type="button">↻ Retry</button>
+                <button class="btn" id="nextButton" type="button">Next Channel ›</button>
             </div>
         </div>
 
-        <!-- CONTROL BAR INSIDE PLAYER -->
+        <!-- Top Floating Player Header (Inside Video) -->
+        <div class="player-top-hud">
+            <span class="hud-format" id="streamFormat">AUTO</span>
+            <span class="hud-live-dot" id="hudLiveDot">● LIVE</span>
+        </div>
+
+        <!-- FLOATING GLASS CONTROL BAR INSIDE PLAYER -->
         <div class="controls" id="controls">
             <button class="ctrl" id="playPause" type="button" aria-label="Play or pause">▶</button>
             <button class="ctrl" id="muteBtn" type="button" aria-label="Mute">🔊</button>
             <span class="ctrl-text" id="ctrlText">HRIDOY TV</span>
-            <button class="ctrl" id="pipBtn" type="button" aria-label="Picture in picture">⧉</button>
-            <button class="ctrl" id="rotateButton" type="button" aria-label="Rotate to landscape fullscreen">⟳</button>
-            <button class="ctrl" id="fullscreenButton" type="button" aria-label="Fullscreen">⛶</button>
+            <button class="ctrl" id="aspectBtn" type="button" aria-label="Video Fit or Fill" title="Aspect Ratio">⤢</button>
+            <button class="ctrl" id="pipBtn" type="button" aria-label="Picture in picture" title="Mini Player">⧉</button>
+            <button class="ctrl" id="rotateButton" type="button" aria-label="Rotate to landscape fullscreen" title="Rotate">⟳</button>
+            <button class="ctrl" id="fullscreenButton" type="button" aria-label="Fullscreen" title="Fullscreen">⛶</button>
         </div>
 
     </div>
 
-    <!-- NOW PLAYING BAR -->
+    <!-- NOW PLAYING INFO BAR -->
     <div class="now-bar">
         <div class="now-left">
             <span class="live-badge off" id="liveBadge">OFF</span>
             <div class="now-text">
                 <h2 id="currentChannel">Select a channel</h2>
-                <p id="currentGroup"></p>
+                <p id="currentGroup">Ready to play</p>
             </div>
         </div>
         <div class="now-right">
             <button class="icon-btn" id="favCurrent" type="button" aria-label="Save to favourites" aria-pressed="false" disabled>☆</button>
-            <span class="brand-box">HRIDOY TV</span>
+            <span class="brand-box">PRO OTT</span>
         </div>
     </div>
 
 </section>
 
 <div class="search-bar" id="searchBar" hidden>
-    <input type="search" id="searchChannel" placeholder="Search channels…" autocomplete="off" aria-label="Search channels">
+    <input type="search" id="searchChannel" placeholder="Search TV channels, sports, news…" autocomplete="off" aria-label="Search channels">
 </div>
 
 <nav class="chips" id="categories" aria-label="Categories"></nav>
@@ -104,10 +123,10 @@
     <section class="about">
         <img src="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/KBPROTV.jpg" alt="KBTV Pro logo">
         <h2>HRIDOY TV</h2>
-        <p class="about-tag">LIVE TV &amp; OTT ENTERTAINMENT</p>
+        <p class="about-tag">NEXT-GEN LIVE TV &amp; OTT ENTERTAINMENT</p>
         <div class="about-info">
             <p>APP NAME : HRIDOY TV</p>
-            <p>VERSION : 3.4.0</p>
+            <p>VERSION : 4.0.0</p>
             <p>MADE BY : HRIDOY HASAN</p>
         </div>
         <div class="notice">
