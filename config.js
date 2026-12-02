@@ -14,7 +14,8 @@ const CONFIG = Object.freeze({
     // PLAYLIST
     PLAYLIST:
     "https://raw.githubusercontent.com/Mrbotrx/Skym3u-copy/refs/heads/main/txyz.m3u",
-
+    "https://raw.githubusercontent.com/Mrbotrx/BD-OTT-PLAYLIST/refs/heads/main/kb_go_playlist.m3u8",
+    
     // AUTO UPDATE
     AUTO_REFRESH: true,
     AUTO_REFRESH_MINUTES: 20,
