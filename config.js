@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "",
+    "TV Network.m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
