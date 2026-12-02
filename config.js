@@ -10,7 +10,6 @@ const CONFIG = Object.freeze({
     // BRANDING
     FALLBACK_LOGO:
     "https://raw.githubusercontent.com/hridoyhasan0199142-eng/Hridoy-Tv-/refs/heads/main/image_1.jpg",
-
     // PLAYLIST
     PLAYLIST:
      "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u",
