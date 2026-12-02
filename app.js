@@ -295,7 +295,7 @@ async function loadPlaylist({ silent = false } = {}) {
         setStatus("");
     }
     catch (error) {
-        console.error("KBTV PRO playlist error:", error);
+        console.error(" HRIDOY TV playlist error:", error);
 
         loadedOnce = true;
 
