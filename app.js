@@ -1,7 +1,7 @@
 "use strict";
 
 /* ==================================
-   KBTV PRO - OTT-style live TV engine
+   HRIDOY TV- OTT-style live TV engine
 ================================== */
 
 const $ = (id) => document.getElementById(id);
@@ -37,9 +37,9 @@ const els = {
 };
 
 const KEYS = {
-    FAV: "kbtvpro.favorites",
-    RECENT: "kbtvpro.recent",
-    STATUS: "kbtvpro.status"
+    FAV: "HRIDOY TV.favorites",
+    RECENT: "HRIDOY TV.recent",
+    STATUS: "HRIDOY TV.status"
 };
 
 // Playback tuning
