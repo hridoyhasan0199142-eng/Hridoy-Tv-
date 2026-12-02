@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://raw.githubusercontent.com/Mrbotrx/Skym3u-copy/refs/heads/main/txyz.m3u",
+    "https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
