@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "https://go.skym3u.dev/6iw5kx.m3u?s=370a",
+    "https://raw.githubusercontent.com/Mrbotrx/Skym3u-copy/refs/heads/main/txyz.m3u",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
