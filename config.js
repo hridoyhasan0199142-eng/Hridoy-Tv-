@@ -13,7 +13,7 @@ const CONFIG = Object.freeze({
 
     // PLAYLIST
     PLAYLIST:
-    "BDIX FTP Web.m3u",
+    "https://iptv-kbtvpro.vercel.app/Bangladesh/isp/best/kb.m3u8",
 
     // AUTO UPDATE
     AUTO_REFRESH: true,
